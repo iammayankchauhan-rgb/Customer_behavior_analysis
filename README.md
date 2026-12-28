@@ -1,5 +1,3 @@
-# Customer_behavior_analysis
-
 # 📊 Customer Shopping Behavior Analysis
 
 ## 📌 Project Overview
